@@ -161,7 +161,7 @@ It demonstrates user authentication, database connectivity, CRUD operations, sea
 # Delete student
 <img width="1822" height="617" alt="Screenshot 2026-12-06 165418" src="https://github.com/user-attachments/assets/0eda7fc3-481d-43c3-ba45-37c0117bdfb8" />
 
-#Search student
+# Search student
 <img width="642" height="272" alt="Screenshot 2026-12-06 165732" src="https://github.com/user-attachments/assets/c17671cd-9dc9-4a4e-b1e9-b846fd9eea8f" />
 <img width="522" height="290" alt="Screenshot 2026-12-06 165747" src="https://github.com/user-attachments/assets/c67f04a1-f8fc-48cb-a739-99f1492161f2" />
 <img width="1286" height="172" alt="Screenshot 2026-12-06 165824" src="https://github.com/user-attachments/assets/1cbb0029-9b29-4d10-8e1d-357b0538a165" />
